@@ -1,0 +1,62 @@
+{
+  "specialNames": {
+    "ryan": {
+      "message": "Hey Ryan, Merry Christmas!",
+      "style": {
+        "fontFamily": "Cinzel, serif",
+        "fontSize": "1.5rem",
+        "color": "#ff0044",
+        "fontWeight": "700",
+        "animation": "typing"
+      }
+    },
+    "r": {
+      "message": "Hey R, Merry Christmas!",
+      "style": {
+        "fontFamily": "Playfair Display, serif",
+        "fontSize": "1.4rem",
+        "color": "#00ccff",
+        "fontWeight": "600",
+        "animation": "fade"
+      }
+    },
+
+
+"roni": {
+  "message": "Hi Lerver ♥, i wish you merry christmass and may your joy and happiness have no bounds. :)",
+  "style": {
+    "fontFamily": "Space Grotesk, Inter, system-ui, sans-serif",
+    "fontSize": "1.6rem",
+    "fontWeight": "500",
+    "letterSpacing": "0.08em",
+    "color": "#ffae42",
+    "textShadow": "0 0 12px rgba(255,140,0,0.9)",
+    "filter": "drop-shadow(0 0 18px rgba(255,120,0,0.8))",
+    "animationConfig": {
+      "type": "css",
+      "name": "neonIgnite",
+      "duration": "900ms",
+      "easing": "ease-out"
+    }
+  }
+}
+
+
+
+
+  },
+"male": [
+    "Merry Christmas, {name}. May this season sharpen your resolve and warm the ground you stand on.",
+    "Season’s greetings, {name}. May the quiet of Christmas teach you strength without noise.",
+    "Joyful Christmas, {name}. Let the lights remind you of all possibilities."
+  ],
+  "female": [
+    "Merry Christmas, {name}. May light follow you gently, even where the year was heavy.",
+    "Season’s joy to you, {name}. May warmth find you before you even ask.",
+    "Joyful Christmas, {name}. May your heart stay open and your spirits high."
+  ],
+  "neutral": [
+    "Merry Christmas, {name}. May this season meet you exactly where you are.",
+    "Season's greetings, {name}. Let peace find you unexpectedly."
+  ]
+}
